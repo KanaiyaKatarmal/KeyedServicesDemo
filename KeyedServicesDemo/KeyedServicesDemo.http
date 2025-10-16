@@ -1,0 +1,6 @@
+@KeyedServicesDemo_HostAddress = http://localhost:5289
+
+GET {{KeyedServicesDemo_HostAddress}}/SetNotification/
+Accept: application/json
+
+###
